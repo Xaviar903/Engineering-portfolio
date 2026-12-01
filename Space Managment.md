@@ -3,7 +3,7 @@
 
 ## Basement
 <img width="1800" height="2400" alt="2026-11-03_11-46-02" src="https://github.com/user-attachments/assets/a8d4d149-bc8e-4e1c-935a-161b3ccaf81a" />
-This is the measurements for the basement that we need to decide if we wanted this or the workshop.
+This is the measurements for the basement that we need to decide if we want this or the workshop.
 We are leaning a little towards basement right now but have not fully decided or confirmed.
 
 ## Decision
